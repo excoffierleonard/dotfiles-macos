@@ -10,11 +10,11 @@
       "overridden": false
     },
     "sass": {
-      "version": "1.109.0",
+      "version": "2.2.0",
       "overridden": false
     },
     "typescript": {
-      "version": "7.0.2",
+      "version": "7.1.2",
       "overridden": false
     }
   }

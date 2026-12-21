@@ -6,3 +6,5 @@
 
 # Ignore .ssh directory
 .ssh
+
+**/.claude/settings.local.json

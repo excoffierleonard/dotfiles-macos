@@ -12,7 +12,10 @@ prefer_editor_prompt: disabled
 pager:
 # Aliases allow you to create nicknames for gh commands
 aliases:
-  co: pr checkout
+    co: pr checkout
+    ship: '!gh pr create --base main --head dev --fill "$@" && gh pr merge dev --auto --merge'
+    propose: '!git push -u origin HEAD && gh pr create --base dev --fill "$@" && gh pr merge --auto --merge'
+    start: '!git switch dev && git pull --prune && { git for-each-ref --format "%(if:equals=[gone])%(upstream:track)%(then)%(refname:short)%(end)" refs/heads | xargs git branch -d; [ -z "$1" ] || git switch -c "$1"; }'
 # The path to a unix socket through which send HTTP connections. If blank, HTTP traffic will be handled by net/http.DefaultTransport.
 http_unix_socket:
 # What web browser gh should use when opening URLs. If blank, will refer to environment.
